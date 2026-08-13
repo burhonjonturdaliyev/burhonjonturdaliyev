@@ -1,25 +1,35 @@
 # Burkhonjon Turdaliyev
-### Mobile Developer
+### Full-Stack Developer
 
-Mobile engineer focused on Flutter, Dart, Android, and Firebase.
-I build production-grade applications with clean architecture, scalable foundations, and maintainable systems.
-Based in Uzbekistan, I care about software that remains reliable as products, teams, and complexity grow.
+Full-stack engineer focused on Flutter, React, Node.js, Python, and AI integrations.
+
+I build scalable web and mobile products—from responsive user interfaces to backend APIs, databases, authentication, and intelligent features. I care about clean architecture, maintainable systems, and reliable delivery as products grow.
+
+Based in Uzbekistan.
 
 ---
 
 ## Tech Stack
 
-**Core**
+**Frontend & Mobile**
 
-Flutter, Dart, Android, Kotlin
+Flutter, Dart, React, JavaScript, TypeScript, Android, Kotlin
 
-**Backend & Platform**
+**Backend & APIs**
 
-Firebase, REST APIs, PostgreSQL, SQLite
+Node.js, Python, REST APIs, authentication, real-time systems
+
+**Databases & Cloud**
+
+PostgreSQL, Firebase, SQLite, Supabase
+
+**AI & Automation**
+
+AI integrations, chatbots, Python automation, API-based AI features
 
 **Engineering**
 
-Mobile architecture, state management, performance optimization, modular codebases, CI/CD, testing
+Clean architecture, state management, performance optimization, modular codebases, CI/CD, testing
 
 **Tools**
 
@@ -29,26 +39,43 @@ Git, GitHub, Android Studio, VS Code, Xcode, Figma
 
 ## Engineering Values
 
-- Build for long-term maintainability, not short-term velocity alone.
-- Keep architecture practical, explicit, and easy to evolve.
-- Treat performance, reliability, and developer experience as product features.
-- Prefer clarity in code, communication, and technical decisions.
+- Build maintainable products, not only quick prototypes.
+- Keep frontend, backend, and database architecture clear and practical.
+- Treat performance, reliability, security, and developer experience as product features.
+- Communicate clearly and make technical decisions based on business goals.
+- Deliver tested, scalable solutions that can grow with the product.
 
 ---
 
 ## Featured Work
 
 ### 1. [Qarzly ERP](https://github.com/burhonjonturdaliyev/qarzly_erp)
-ERP and POS platform for operational workflows across admin, seller, inventory, delivery, and finance. Built with Flutter and a Node.js/PostgreSQL backend, with production deployment at [qarzly.uz](https://qarzly.uz).
+
+Full-stack ERP and POS platform for business operations across administration, sales, inventory, delivery, and finance. Built with Flutter on the client side and Node.js/PostgreSQL backend services. Production deployment: [qarzly.uz](https://qarzly.uz).
 
 ### 2. [Kassa App](https://github.com/burhonjonturdaliyev/kassa_app)
-Feature-structured Flutter POS application with Bloc-based state management and clear domain boundaries. Covers authentication, stock control, suppliers, transfers, warehouse operations, and day-to-day retail workflows.
+
+Feature-structured Flutter POS application for retail workflows. Includes authentication, stock control, suppliers, warehouse transfers, and daily operational management using a clean, maintainable architecture.
 
 ### 3. [Akfa App](https://github.com/burhonjonturdaliyev/akfa_app)
-Flutter mobile product focused on practical delivery concerns: routing, state management, device integrations, file handling, maps, charts, sharing, and notifications. Designed to support product growth without losing structure.
+
+Cross-platform Flutter application focused on routing, state management, device integrations, file handling, maps, charts, sharing, and notifications. Designed for product growth without losing code structure.
 
 ### 4. [Harbiy App](https://github.com/burhonjonturdaliyev/harbiy_app)
-Windows-focused Flutter admin system for battalion and personnel management. Built with Riverpod, Drift, and SQLite, with a modular feature structure for local-first administration and desktop-oriented workflows.
+
+Windows-focused Flutter administration system for battalion and personnel management. Built with Riverpod, Drift, and SQLite using a modular, local-first architecture.
+
+---
+
+## What I Build
+
+- Full-stack web applications with React and Node.js
+- Flutter mobile apps for Android and iOS
+- REST APIs, databases, authentication, and admin panels
+- Business systems: ERP, CRM, POS, dashboards, and booking platforms
+- Python automation and backend services
+- AI-powered features, chatbots, and third-party API integrations
+- Improvements, bug fixes, testing, and deployment support
 
 ---
 
@@ -60,4 +87,4 @@ Windows-focused Flutter admin system for battalion and personnel management. Bui
 
 ---
 
-Open to meaningful collaboration on high-quality mobile products.
+Open to collaboration on web, mobile, backend, and AI-powered products.
