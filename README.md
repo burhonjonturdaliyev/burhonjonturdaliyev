@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=200&section=header&text=Burkhonjon%20Turdaliyev&fontSize=44&fontColor=ffffff&fontAlignY=36&desc=Full-Stack%20%26%20Mobile%20Engineer&descSize=18&descAlignY=58" alt="Burkhonjon Turdaliyev" width="100%" />
+<img src="./assets/header.svg" alt="Burkhonjon Turdaliyev — Full-Stack &amp; Mobile Engineer" width="100%" />
 
 <a href="https://git.io/typing-svg">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3500&pause=900&color=36BCF7&center=true&vCenter=true&width=640&lines=Flutter+%E2%80%A2+React+%E2%80%A2+Node.js+%E2%80%A2+Python;ERP%2C+POS+%26+CRM+systems+in+production;AI+integrations+%26+automation;Clean+architecture.+Reliable+delivery." alt="Typing SVG" />
@@ -169,10 +169,10 @@ location:    Uzbekistan
 ## 📊 GitHub Stats
 
 <div align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=burhonjonturdaliyev&show_icons=true&count_private=true&include_all_commits=true&hide_border=true&theme=tokyonight&rank_icon=github" alt="GitHub stats" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=burhonjonturdaliyev&layout=compact&langs_count=8&hide_border=true&theme=tokyonight" alt="Top languages" />
+  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=burhonjonturdaliyev&show_icons=true&count_private=true&hide_border=true&theme=tokyonight&rank_icon=github&card_width=420" alt="GitHub stats" />
+  <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=burhonjonturdaliyev&layout=compact&langs_count=6&hide=cmake,c%2B%2B,c,swift,objective-c&hide_border=true&theme=tokyonight&card_width=420" alt="Top languages" />
   <br />
-  <img width="85%" src="https://streak-stats.demolab.com?user=burhonjonturdaliyev&hide_border=true&theme=tokyonight" alt="GitHub streak" />
+  <img width="98%" src="https://streak-stats.demolab.com?user=burhonjonturdaliyev&hide_border=true&theme=tokyonight" alt="GitHub streak" />
 </div>
 
 ---

@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="240" viewBox="0 0 1200 240" role="img" aria-label="Burkhonjon Turdaliyev — Full-Stack and Mobile Engineer">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0B1220"/>
+      <stop offset="0.55" stop-color="#132A3E"/>
+      <stop offset="1" stop-color="#1E4A62"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#36BCF7"/>
+      <stop offset="1" stop-color="#7C5CFF"/>
+    </linearGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M32 0H0V32" fill="none" stroke="#FFFFFF" stroke-opacity="0.04"/>
+    </pattern>
+  </defs>
+  <rect width="1200" height="240" rx="18" fill="url(#bg)"/>
+  <rect width="1200" height="240" rx="18" fill="url(#grid)"/>
+  <circle cx="1080" cy="40" r="140" fill="#36BCF7" opacity="0.08"/>
+  <circle cx="1150" cy="210" r="90" fill="#7C5CFF" opacity="0.10"/>
+  <g font-family="Segoe UI, Helvetica, Arial, sans-serif">
+    <text x="64" y="104" font-size="50" font-weight="700" fill="#FFFFFF">Burkhonjon Turdaliyev</text>
+    <rect x="64" y="124" width="96" height="4" rx="2" fill="url(#accent)"/>
+    <text x="64" y="166" font-size="22" font-weight="500" fill="#C9D7E3">Full-Stack &amp; Mobile Engineer</text>
+    <text x="64" y="200" font-size="16" fill="#8FA6B8" font-family="Consolas, Menlo, monospace">Flutter  ·  React  ·  Node.js  ·  Python  ·  PostgreSQL  ·  AI</text>
+  </g>
+  <g font-family="Consolas, Menlo, monospace" font-size="15" fill="#36BCF7" opacity="0.55">
+    <text x="880" y="96">const engineer = {</text>
+    <text x="900" y="122">builds: ["ERP", "POS", "CRM"],</text>
+    <text x="900" y="148">ships: "production",</text>
+    <text x="880" y="174">};</text>
+  </g>
+</svg>
