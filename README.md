@@ -91,14 +91,14 @@ location:    Uzbekistan
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h3>🧾 Qarzly ERP</h3>
+      <h3>🧾 <a href="https://github.com/burhonjonturdaliyev/qarzly-erp-case-study">Qarzly ERP</a></h3>
       <p>Full-stack <b>ERP & POS platform</b> covering administration, sales, inventory, delivery, and finance. Flutter clients on top of Node.js / PostgreSQL services, plus a dedicated delivery app and restaurant admin.</p>
       <p>
         <img src="https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white" />
         <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white" />
         <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" />
       </p>
-      <p>🌐 <a href="https://qarzly.uz"><b>qarzly.uz</b></a> · <code>In production</code></p>
+      <p>🌐 <a href="https://qarzly.uz"><b>qarzly.uz</b></a> · 📖 <a href="https://github.com/burhonjonturdaliyev/qarzly-erp-case-study"><b>Case study →</b></a></p>
     </td>
     <td width="50%" valign="top">
       <h3>🛒 Kassa App</h3>
