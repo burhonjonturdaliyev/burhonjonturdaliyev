@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./assets/header.svg" alt="Burkhonjon Turdaliyev — Full-Stack &amp; Mobile Engineer" width="100%" />
+<img src="./assets/header.svg" alt="Burkhonjon Turdialiev — Full-Stack &amp; Mobile Engineer" width="100%" />
 
 <a href="https://git.io/typing-svg">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3500&pause=900&color=36BCF7&center=true&vCenter=true&width=640&lines=Flutter+%E2%80%A2+React+%E2%80%A2+Node.js+%E2%80%A2+Python;ERP%2C+POS+%26+CRM+systems+in+production;AI+integrations+%26+automation;Clean+architecture.+Reliable+delivery." alt="Typing SVG" />

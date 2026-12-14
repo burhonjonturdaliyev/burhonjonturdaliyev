@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="240" viewBox="0 0 1200 240" role="img" aria-label="Burkhonjon Turdaliyev — Full-Stack and Mobile Engineer">
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="240" viewBox="0 0 1200 240" role="img" aria-label="Burkhonjon Turdialiev — Full-Stack and Mobile Engineer">
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0" stop-color="#0B1220"/>
@@ -18,7 +18,7 @@
   <circle cx="1080" cy="40" r="140" fill="#36BCF7" opacity="0.08"/>
   <circle cx="1150" cy="210" r="90" fill="#7C5CFF" opacity="0.10"/>
   <g font-family="Segoe UI, Helvetica, Arial, sans-serif">
-    <text x="64" y="104" font-size="50" font-weight="700" fill="#FFFFFF">Burkhonjon Turdaliyev</text>
+    <text x="64" y="104" font-size="50" font-weight="700" fill="#FFFFFF">Burkhonjon Turdialiev</text>
     <rect x="64" y="124" width="96" height="4" rx="2" fill="url(#accent)"/>
     <text x="64" y="166" font-size="22" font-weight="500" fill="#C9D7E3">Full-Stack &amp; Mobile Engineer</text>
     <text x="64" y="200" font-size="16" fill="#8FA6B8" font-family="Consolas, Menlo, monospace">Flutter  ·  React  ·  Node.js  ·  Python  ·  PostgreSQL  ·  AI</text>
