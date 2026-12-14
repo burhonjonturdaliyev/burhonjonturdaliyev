@@ -75,6 +75,21 @@ location:    Uzbekistan
 
 <table>
   <tr>
+    <td colspan="2" valign="top">
+      <h3>🏨 <a href="https://github.com/burhonjonturdaliyev/mehmon-pms-case-study">Mehmon PMS</a></h3>
+      <p>Multi-tenant <b>hotel property management system</b> for Uzbekistan: reception, drag-and-drop room grid, folio & cashier shifts, housekeeping, night audit, ADR/RevPAR reports, passport MRZ scanning, and integrations with E-mehmon, fiscal receipts and OTAs via Channex. Overbooking blocked at three layers, outbox-based integrations, 44 automated tests on real PostgreSQL.</p>
+      <a href="https://github.com/burhonjonturdaliyev/mehmon-pms-case-study"><img src="https://raw.githubusercontent.com/burhonjonturdaliyev/mehmon-pms-case-study/main/screenshots/shaxmatka.png" alt="Mehmon PMS room grid" width="100%" /></a>
+      <p>
+        <img src="https://img.shields.io/badge/NestJS-E0234E?style=flat-square&logo=nestjs&logoColor=white" />
+        <img src="https://img.shields.io/badge/React%2019-20232A?style=flat-square&logo=react&logoColor=61DAFB" />
+        <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" />
+        <img src="https://img.shields.io/badge/Drizzle%20ORM-C5F74F?style=flat-square&logo=drizzle&logoColor=black" />
+        <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" />
+      </p>
+      <p>📖 <a href="https://github.com/burhonjonturdaliyev/mehmon-pms-case-study"><b>Read the case study →</b></a></p>
+    </td>
+  </tr>
+  <tr>
     <td width="50%" valign="top">
       <h3>🧾 Qarzly ERP</h3>
       <p>Full-stack <b>ERP & POS platform</b> covering administration, sales, inventory, delivery, and finance. Flutter clients on top of Node.js / PostgreSQL services, plus a dedicated delivery app and restaurant admin.</p>
@@ -127,7 +142,7 @@ location:    Uzbekistan
 | Domain | Projects |
 | --- | --- |
 | **Business & CRM** | Fast-food CRM, phone-shop CRM, accounting web panel, auto-sales platform, tech-support desk |
-| **Hospitality & Booking** | Property management system (PMS), restaurant POS, dental clinic app |
+| **Hospitality & Booking** | Restaurant POS, booking platforms, dental clinic app |
 | **Logistics** | Fleet & driver tracking (driver + admin apps), delivery apps, warehouse clients |
 | **EdTech** | Education platform, school & academy apps, parent/teacher companion apps |
 | **Access & Security** | Face-ID dormitory access, face-control desktop/web apps, NVR camera monitoring |
